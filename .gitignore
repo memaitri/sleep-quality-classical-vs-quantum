@@ -1,0 +1,33 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+.venv/
+env/
+venv/
+
+# ── Trained model binaries (regenerate with classical_model.py / quantum_model.py) ──
+models/*.joblib
+models/*.npy
+
+# ── Auto-generated data splits (regenerate by running the model scripts) ──────
+models/X_train.csv
+models/X_test.csv
+models/y_train.csv
+models/y_test.csv
+
+# ── Raw dataset (regenerate with data/generate_dataset.py) ───────────────────
+data/sleep_data.csv
+
+# ── Circuit generation helper (build-time script, not part of the app) ───────
+app/assets/gen_circuit.py
+
+# ── Stray empty directory created by brace-expansion typo ───────────────────
+{data,models,app}/
+
+# ── OS / editor noise ────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
